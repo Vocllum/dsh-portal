@@ -23,11 +23,19 @@ A dropdown in the title bar of **DeepSeek Harness (DSH) Desktop on Windows** tha
 
 ## Install
 
+In DSH, open **Plugins**, choose **Add plugin**, and enter:
+
+```
+github:Vocllum/dsh-portal
+```
+
+Or from a terminal:
+
 ```sh
 dsh plugin --profile desktop add "github:Vocllum/dsh-portal"
 ```
 
-Launch DSH Desktop once, quit it fully, run the command, then open DSH again.
+For DSH Desktop, open it once, quit it fully, run the command, then open it again. If your terminal has no `dsh`, install it from the app menu: **Manage dsh Command…**. Use `--profile web` for `dsh web`.
 
 ## Use
 

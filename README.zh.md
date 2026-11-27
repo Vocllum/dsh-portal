@@ -23,11 +23,19 @@
 
 ## 安装
 
+在 DSH 里打开**插件**，点**添加插件**，输入：
+
+```
+github:Vocllum/dsh-portal
+```
+
+或者在终端里：
+
 ```sh
 dsh plugin --profile desktop add "github:Vocllum/dsh-portal"
 ```
 
-先启动一次 DSH 桌面端并完全退出，运行命令，再重新打开 DSH。
+桌面端：先打开一次，完全退出，运行命令，再重新打开。终端里没有 `dsh` 的话，在应用菜单里选**管理 dsh 命令…**安装。`dsh web` 用 `--profile web`。
 
 ## 使用
 
