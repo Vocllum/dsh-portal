@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Portal",
+    "description": "A title-bar dropdown for DSH Desktop on Windows that switches the whole window between the local DSH and any DSH WebUI you add, such as a Mac or a server reached over Tailscale."
+  }
+}

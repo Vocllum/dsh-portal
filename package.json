@@ -1,0 +1,58 @@
+{
+  "name": "@vocllum/dsh-portal",
+  "version": "0.1.0",
+  "description": "Title-bar dropdown for DSH Desktop on Windows: switch the whole window between the local DSH and any DSH WebUI you add.",
+  "license": "MIT",
+  "author": "Vocllum",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vocllum/dsh-portal.git"
+  },
+  "homepage": "https://github.com/Vocllum/dsh-portal#readme",
+  "bugs": {
+    "url": "https://github.com/Vocllum/dsh-portal/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "workspace",
+    "remote",
+    "webui",
+    "tailscale",
+    "windows"
+  ],
+  "type": "module",
+  "icon": "lib/icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*": "./locale/*"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check lib/index.js && node --check lib/client.js"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

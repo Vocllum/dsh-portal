@@ -1,0 +1,3 @@
+- insert:
+    - id: portal
+      name: '@vocllum/dsh-portal'

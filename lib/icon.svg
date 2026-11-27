@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="switcher-body" x1="0.15" y1="0" x2="0.85" y2="1"><stop stop-color="#ffa27a"/><stop offset="1" stop-color="#f1503a"/></linearGradient>
+    <linearGradient id="switcher-deep" x1="0.15" y1="0" x2="0.85" y2="1"><stop stop-color="#f97d5d"/><stop offset="1" stop-color="#a44040"/></linearGradient>
+    <linearGradient id="switcher-gold" x1="0.15" y1="0" x2="0.85" y2="1"><stop stop-color="#ffe27d"/><stop offset="1" stop-color="#f6a81c"/></linearGradient>
+    <filter id="switcher-sh" filterUnits="userSpaceOnUse" x="0" y="0" width="36" height="36" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dy="1.7" result="far"/><feFlood flood-color="#793743" flood-opacity="0.14"/><feComposite in2="far" operator="in" result="far-shadow"/><feGaussianBlur in="SourceAlpha" stdDeviation="0.5"/><feOffset dy="0.6" result="near"/><feFlood flood-color="#793743" flood-opacity="0.12"/><feComposite in2="near" operator="in" result="near-shadow"/><feMerge><feMergeNode in="far-shadow"/><feMergeNode in="near-shadow"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="switcher-sh-s" filterUnits="userSpaceOnUse" x="0" y="0" width="36" height="36" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.8"/><feOffset dy="0.9" result="far"/><feFlood flood-color="#793743" flood-opacity="0.12"/><feComposite in2="far" operator="in" result="far-shadow"/><feGaussianBlur in="SourceAlpha" stdDeviation="0.35"/><feOffset dy="0.4" result="near"/><feFlood flood-color="#793743" flood-opacity="0.1"/><feComposite in2="near" operator="in" result="near-shadow"/><feMerge><feMergeNode in="far-shadow"/><feMergeNode in="near-shadow"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="switcher-back" x1="0.15" y1="0" x2="0.85" y2="1"><stop stop-color="#ffd1b3"/><stop offset="1" stop-color="#ffae88"/></linearGradient>
+  </defs>
+  <g transform="translate(1.44 1.44) scale(0.92)">
+  <g filter="url(#switcher-sh-s)"><path d="M14.4 5H25.6A5.4 5.4 0 0 1 31 10.4V21.6A5.4 5.4 0 0 1 25.6 27H14.4A5.4 5.4 0 0 1 9 21.6V10.4A5.4 5.4 0 0 1 14.4 5Z" fill="url(#switcher-back)"/></g><g filter="url(#switcher-sh)"><path d="M10.4 9H21.6A5.4 5.4 0 0 1 27 14.4V25.6A5.4 5.4 0 0 1 21.6 31H10.4A5.4 5.4 0 0 1 5 25.6V14.4A5.4 5.4 0 0 1 10.4 9Z" fill="url(#switcher-body)"/></g><path d="M10.2 16.1H21.8M19.3 13.6L21.8 16.1L19.3 18.6M21.8 23.9H10.2M12.7 21.4L10.2 23.9L12.7 26.4" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

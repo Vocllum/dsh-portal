@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "传送门",
+    "description": "在 Windows 版 DSH 桌面端的标题栏里加一个下拉菜单，把整个窗口在本地 DSH 和你添加的任意 DSH WebUI（比如通过 Tailscale 访问的 Mac 或服务器）之间切换。"
+  }
+}
